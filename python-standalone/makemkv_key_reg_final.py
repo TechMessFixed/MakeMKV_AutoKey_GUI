@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 import winreg
 
 # Fetch the web page HTML
-response = requests.get('https://forum.makemkv.com/forum/viewtopic.php?f=5&t=1053')
+response = requests.get('https://forum.makemkv.com/forum/viewtopic.php?f=5&t=1053', timeout=30)
 html = response.content
 
 # Parse the HTML with BeautifulSoup
