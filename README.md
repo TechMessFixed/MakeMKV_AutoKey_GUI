@@ -23,7 +23,7 @@ Or you can download it from a direct link from GitHub here
 
 [Download](https://github.com/MiTechMess/MakeMKV_AutoKey_GUI/releases/download/v1.0.0/MakeMKV_AutoKey_GUI.exe)
 
-# ⚙️ Requirements
+# ⚙️ GUI requirements
 You shouldn't need anything to run this on Windows, you should have .NET runtimes pre installed.
 
 If not you will need to download Visual C++ Redistributable for Visual Studio 2015 
@@ -57,18 +57,15 @@ Don't worry this is because its not signed, i don't know how to do that.
 Click "MORE INFO" and then click "Run Anyway", again all the source is on GitHub so you can check the source for anything
 that shouldn't be. 
 
-# ⁉️ WHY IS THE FILE SO BIG!
-I've never made an app in my life, this was my first try.
-I think it's because I've included everything that Python needs without you needing to install Python.
-But mostly it's because i know nothing and I'm sure if i had skill, it could be made smaller.
+# ℹ️ Standalone script requirements
+The Windows GUI does not require Python. The optional standalone script requires Python 3.10 and the packages listed in `python-standalone/requirements.txt`.
 
 # ‼️ I DON'T TRUST YOUR .EXE! IT COULD BE ANYTHING!
 That's fine, I've included all the code so you can check it for your self. 
 You don't need to run the .exe the easiest way to update your MakeMKV key you can use the standalone-python script,
 which again you can check the source code here on GitHub to make sure nothing is going on.
 
-But basically this GUI is a simple windows form that uses a button to call the python script, 
-run it and then update the GUI to tell the user its finished. 
+The Windows Forms app fetches the MakeMKV beta key, checks that the page contains a plausible key, and then writes it to the current user's MakeMKV registry entry. The standalone Python script performs the same update for users who prefer running it directly.
 
 # ☕ Donate
 Like this script? you could always buy me a coffee.
