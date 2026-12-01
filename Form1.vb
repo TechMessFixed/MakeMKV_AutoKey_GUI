@@ -27,7 +27,7 @@ Public Class Form1
         If Not String.IsNullOrEmpty(args.Data) Then
             If args.Data.Contains("key_added") Then
                 ' Invoke the method on the UI thread
-                TextBox1.Invoke(Sub() TextBox1.AppendText("MakeMKV Key updated!" & vbCrLf))
+                TextBox1.Invoke(Sub() TextBox1.AppendText("MakeMKV Key updated!"))
 
             End If
         End If
