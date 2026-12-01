@@ -5,6 +5,7 @@ import winreg
 
 # Fetch the web page HTML
 response = requests.get('https://forum.makemkv.com/forum/viewtopic.php?f=5&t=1053', timeout=30)
+response.raise_for_status()
 html = response.content
 
 # Parse the HTML with BeautifulSoup
