@@ -1,2 +1,2 @@
-beautifulsoup4==4.11.2
-Requests==2.33.0
+beautifulsoup4==4.15.0
+Requests==2.34.2
