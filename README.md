@@ -1,9 +1,8 @@
 # ❗This repo is archived! ❗
 
-You can find the new project.
+# You can find the new project.
 
-[MakeMKV-AutoKey](https://github.com/TechMessSoftware/MakeMKV-AutoKey)
-
+# [MakeMKV-AutoKey](https://github.com/TechMessSoftware/MakeMKV-AutoKey)
 
 ![logo](images/MakeMKV_AutoKey_GUI_logo.png?raw=true "logo")
 
